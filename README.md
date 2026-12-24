@@ -153,9 +153,9 @@ I contributed collaboratively across multiple parts of the team project, helping
 
 This was developed as a team project. Add the names and GitHub profiles of the actual teammates/contributors here, with their agreement:
 
-- [Team member name] — [contribution]
-- [Team member name] — [contribution]
-- [Team member name] — [contribution]
+- [Omkar Upadhyay]
+- [Krishna Singh]
+- [Vinit singh] 
 
 ## Project Notes and Security
 
