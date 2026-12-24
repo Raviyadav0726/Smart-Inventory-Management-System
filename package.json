@@ -1,0 +1,21 @@
+{
+  "name": "smart-inventory-system",
+  "version": "1.0.0",
+  "description": "IoT-enabled RFID asset and maintenance tracking system",
+  "scripts": {
+    "start": "cd memory-mirror && npm start",
+    "dev": "cd memory-mirror && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "setup": "cd memory-mirror && npm install && cd ../frontend && npm install"
+  },
+  "keywords": [
+    "esp32",
+    "rfid",
+    "asset-tracking",
+    "maintenance-tracker",
+    "supabase",
+    "qr-code"
+  ],
+  "license": "ISC"
+}
